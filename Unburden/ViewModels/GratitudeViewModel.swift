@@ -11,7 +11,7 @@ final class GratitudeViewModel {
         do {
             gratitudes = try await storage.loadGratitudes()
         } catch {
-            print("Failed to load gratitudes: \(error)")
+            log.error("Failed to load gratitudes: \(error)")
         }
     }
 

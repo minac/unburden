@@ -14,7 +14,7 @@ final class MoodViewModel {
         do {
             moods = try await storage.loadMoods()
         } catch {
-            print("Failed to load moods: \(error)")
+            log.error("Failed to load moods: \(error)")
         }
     }
 
