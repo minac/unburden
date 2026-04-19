@@ -6,7 +6,7 @@ A minimalist iOS journaling app to release worries, record gratitude, and track 
 
 - **Worry Box**: Write down worries and watch them fade away
 - **Gratitude Box**: Keep a running list of things you're grateful for
-- **Mood Tracker**: Log your mood with a simple emoji picker
+- **Mood Tracker**: Log your mood with an 8-option emoji grid (4-column layout)
 
 ## Requirements
 
